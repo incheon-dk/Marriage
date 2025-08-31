@@ -1,8 +1,9 @@
 project:
   type: website
+  output-dir: docs
 
 website:
-  title: "20250831 Marriage"
+  title: "Marriage Steps"
   navbar:
     right:
       - about.qmd
